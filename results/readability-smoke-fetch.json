@@ -1,0 +1,191 @@
+[
+  {
+    "url": "https://www.nytimes.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 298.3808,
+    "status": 200,
+    "parseTimeMs": 2627.4465,
+    "parsedTextLength": 1564,
+    "errors": null
+  },
+  {
+    "url": "https://www.theguardian.com/international",
+    "fetchOk": false,
+    "fetchTimeMs": null,
+    "status": null,
+    "parseTimeMs": null,
+    "parsedTextLength": 0,
+    "errors": "per-url-timeout"
+  },
+  {
+    "url": "https://medium.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 174.62980000000005,
+    "status": 200,
+    "parseTimeMs": 174.6255,
+    "parsedTextLength": 74,
+    "errors": null
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML",
+    "fetchOk": true,
+    "fetchTimeMs": 262.41889999999995,
+    "status": 200,
+    "parseTimeMs": 219.20550000000003,
+    "parsedTextLength": 5291,
+    "errors": null
+  },
+  {
+    "url": "https://blog.google/",
+    "fetchOk": false,
+    "fetchTimeMs": null,
+    "status": null,
+    "parseTimeMs": null,
+    "parsedTextLength": 0,
+    "errors": "per-url-timeout"
+  },
+  {
+    "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+    "fetchOk": true,
+    "fetchTimeMs": 485.09549999999996,
+    "status": 200,
+    "parseTimeMs": 2089.3577,
+    "parsedTextLength": 199116,
+    "errors": null
+  },
+  {
+    "url": "https://github.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 239.86029999999994,
+    "status": 200,
+    "parseTimeMs": 490.1399,
+    "parsedTextLength": 1450,
+    "errors": null
+  },
+  {
+    "url": "https://news.ycombinator.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 827.851,
+    "status": 200,
+    "parseTimeMs": 180.67279999999982,
+    "parsedTextLength": 3468,
+    "errors": null
+  },
+  {
+    "url": "https://www.bbc.com/news",
+    "fetchOk": true,
+    "fetchTimeMs": 230.33290000000005,
+    "status": 200,
+    "parseTimeMs": 681.7109,
+    "parsedTextLength": 1529,
+    "errors": null
+  },
+  {
+    "url": "https://www.cnn.com/",
+    "fetchOk": false,
+    "fetchTimeMs": null,
+    "status": null,
+    "parseTimeMs": null,
+    "parsedTextLength": 0,
+    "errors": "per-url-timeout"
+  },
+  {
+    "url": "https://www.washingtonpost.com/",
+    "fetchOk": false,
+    "fetchTimeMs": null,
+    "status": null,
+    "parseTimeMs": null,
+    "parsedTextLength": 0,
+    "errors": "fetch-error: The operation was aborted."
+  },
+  {
+    "url": "https://techcrunch.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 263.48780000000005,
+    "status": 200,
+    "parseTimeMs": 537.8023999999999,
+    "parsedTextLength": 1421,
+    "errors": null
+  },
+  {
+    "url": "https://www.theverge.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 217.1812,
+    "status": 200,
+    "parseTimeMs": 781.4586999999999,
+    "parsedTextLength": 11256,
+    "errors": null
+  },
+  {
+    "url": "https://arstechnica.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 1164.461,
+    "status": 200,
+    "parseTimeMs": 900.5725000000002,
+    "parsedTextLength": 20078,
+    "errors": null
+  },
+  {
+    "url": "https://www.reddit.com/r/programming/",
+    "fetchOk": true,
+    "fetchTimeMs": 515.7488000000001,
+    "status": 403,
+    "parseTimeMs": 449.5331000000001,
+    "parsedTextLength": 141,
+    "errors": null
+  },
+  {
+    "url": "https://stackoverflow.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 1120.8903,
+    "status": 200,
+    "parseTimeMs": 654.4529999999997,
+    "parsedTextLength": 25569,
+    "errors": null
+  },
+  {
+    "url": "https://dev.to/",
+    "fetchOk": true,
+    "fetchTimeMs": 533.1002000000001,
+    "status": 200,
+    "parseTimeMs": 774.8735999999999,
+    "parsedTextLength": 3250,
+    "errors": null
+  },
+  {
+    "url": "https://www.smashingmagazine.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 793.6404,
+    "status": 200,
+    "parseTimeMs": 968.8490999999999,
+    "parsedTextLength": 4958,
+    "errors": null
+  },
+  {
+    "url": "https://www.apple.com/newsroom/",
+    "fetchOk": true,
+    "fetchTimeMs": 890.6364000000001,
+    "status": 200,
+    "parseTimeMs": 399.56089999999995,
+    "parsedTextLength": 8550,
+    "errors": null
+  },
+  {
+    "url": "https://blog.cloudflare.com/",
+    "fetchOk": true,
+    "fetchTimeMs": 1471.1643,
+    "status": 200,
+    "parseTimeMs": 222.73719999999958,
+    "parsedTextLength": 1947,
+    "errors": null
+  },
+  {
+    "url": "https://www.nasa.gov/",
+    "fetchOk": true,
+    "fetchTimeMs": 888.7357000000001,
+    "status": 200,
+    "parseTimeMs": 445.9704999999999,
+    "parsedTextLength": 870,
+    "errors": null
+  }
+]
